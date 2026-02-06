@@ -1,0 +1,29 @@
+.main{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+    gap: 2rem ;
+}
+
+.main > :nth-child(5) {
+  grid-column: 2 / 3;
+}
+
+.main > :nth-child(6) {
+  grid-column: 3 / 4;
+}
+
+.main li{
+    list-style: none;
+}
+
+.main li img{
+    width: 20rem;
+    height: 30rem;
+}
+
+.container{
+    max-width: 1200px;
+    padding: 0 3.2rem;
+    margin: 0 auto;
+}

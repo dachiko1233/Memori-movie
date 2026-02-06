@@ -1,0 +1,24 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html{
+  font-size: 62.5%;
+  box-sizing: border-box;
+}
+
+
+body{
+  background-image: url(../src/picture/cinema.avif);
+  background-position: center;
+  font-weight: 400;
+
+}
+
+
+.app-container{
+  max-width: 120rem;
+  margin: 0 auto;
+}
